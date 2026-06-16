@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+# Hi, I'm Serik 👋
+
+## About Me
+- 🌱 I'm currently learning Git and version control
+- 💻 I'm interested in Cloud Computing
+- 📫 How to reach me: serik.cloud@gmail.com
+
+## Projects
+- [git-learning-log](https://github.com/serikoding/git-learning-log) - My first Git project tracking a learning log
